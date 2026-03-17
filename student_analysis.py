@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 # -----------------------------
 np.random.seed(42)
 
-n = 60
+n = 100
 
 df = pd.DataFrame({
     "Student": [f"S{i}" for i in range(1, n+1)],
@@ -43,13 +43,13 @@ df["Category"] = df.apply(classify, axis=1)
 # -----------------------------
 # 4. ANALYSIS
 # -----------------------------
-print("\n📊 Category Distribution:")
+print("\n Category Distribution:")
 print(df["Category"].value_counts())
 
-print("\n📉 Average Score by Category:")
+print("\n Average Score by Category:")
 print(df.groupby("Category")["Average"].mean())
 
-print("\n⚠️ At Risk Students:")
+print("\n At Risk Students:")
 print(df[df["Category"] == "At Risk"][["Student","Average"]])
 
 # -----------------------------
@@ -66,5 +66,5 @@ df.to_csv("student_analysis.csv", index=False)
 # -----------------------------
 # 7. FINAL OUTPUT
 # -----------------------------
-print("\n✅ Dataset Ready (student_analysis.csv saved)")
+print("\n Dataset Ready (student_analysis.csv saved)")
 df.head()
