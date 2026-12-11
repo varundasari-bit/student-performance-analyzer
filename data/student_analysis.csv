@@ -1,0 +1,101 @@
+Student,Math,Science,English,Attendance,Average,Score Band,Attendance Band,Strongest Subject,Needs Practice,Score Range,Rank
+Student001,53.0,69.0,68.0,70.0,63.3,Developing (60-69),Low attendance (<75%),Science,Math,16.0,55
+Student002,56.0,77.0,53.0,74.0,62.0,Developing (60-69),Low attendance (<75%),Science,English,24.0,60
+Student003,91.0,91.0,81.0,96.0,87.7,Advanced (80-100),High attendance (90-100%),Math,English,10.0,7
+Student004,82.0,69.0,77.0,80.0,76.0,Proficient (70-79),Regular attendance (75-89%),Math,Science,13.0,32
+Student005,81.0,75.0,86.0,83.0,80.7,Advanced (80-100),Regular attendance (75-89%),English,Science,11.0,21
+Student006,50.0,52.0,52.0,84.0,51.3,Needs support (<60),Regular attendance (75-89%),Science,Math,2.0,88
+Student007,65.0,69.0,50.0,80.0,61.3,Developing (60-69),Regular attendance (75-89%),Science,English,19.0,64
+Student008,56.0,73.0,64.0,93.0,64.3,Developing (60-69),High attendance (90-100%),Science,Math,17.0,54
+Student009,38.0,39.0,65.0,73.0,47.3,Needs support (<60),Low attendance (<75%),English,Math,27.0,96
+Student010,65.0,62.0,47.0,87.0,58.0,Needs support (<60),Regular attendance (75-89%),Math,English,18.0,74
+Student011,57.0,45.0,49.0,80.0,50.3,Needs support (<60),Regular attendance (75-89%),Math,Science,12.0,91
+Student012,73.0,78.0,88.0,97.0,79.7,Proficient (70-79),High attendance (90-100%),English,Math,15.0,24
+Student013,65.0,57.0,52.0,84.0,58.0,Needs support (<60),Regular attendance (75-89%),Math,English,13.0,74
+Student014,68.0,59.0,72.0,75.0,66.3,Developing (60-69),Regular attendance (75-89%),English,Science,13.0,51
+Student015,85.0,79.0,74.0,77.0,79.3,Proficient (70-79),Regular attendance (75-89%),Math,English,11.0,27
+Student016,73.0,70.0,72.0,95.0,71.7,Proficient (70-79),High attendance (90-100%),Math,Science,3.0,39
+Student017,84.0,70.0,78.0,90.0,77.3,Proficient (70-79),High attendance (90-100%),Math,Science,14.0,30
+Student018,70.0,70.0,74.0,89.0,71.3,Proficient (70-79),Regular attendance (75-89%),English,Math,4.0,41
+Student019,68.0,49.0,62.0,87.0,59.7,Needs support (<60),Regular attendance (75-89%),Math,Science,19.0,69
+Student020,53.0,57.0,44.0,89.0,51.3,Needs support (<60),Regular attendance (75-89%),Science,English,13.0,88
+Student021,65.0,77.0,84.0,80.0,75.3,Proficient (70-79),Regular attendance (75-89%),English,Math,19.0,33
+Student022,66.0,58.0,48.0,87.0,57.3,Needs support (<60),Regular attendance (75-89%),Math,English,18.0,76
+Student023,82.0,56.0,81.0,79.0,73.0,Proficient (70-79),Regular attendance (75-89%),Math,Science,26.0,37
+Student024,64.0,49.0,73.0,75.0,62.0,Developing (60-69),Regular attendance (75-89%),English,Science,24.0,60
+Student025,83.0,96.0,78.0,100.0,85.7,Advanced (80-100),High attendance (90-100%),Science,English,18.0,10
+Student026,93.0,75.0,90.0,99.0,86.0,Advanced (80-100),High attendance (90-100%),Math,Science,18.0,9
+Student027,64.0,70.0,52.0,73.0,62.0,Developing (60-69),Low attendance (<75%),Science,English,18.0,60
+Student028,58.0,66.0,65.0,84.0,63.0,Developing (60-69),Regular attendance (75-89%),Science,Math,8.0,57
+Student029,81.0,64.0,79.0,80.0,74.7,Proficient (70-79),Regular attendance (75-89%),Math,Science,17.0,34
+Student030,69.0,53.0,57.0,82.0,59.7,Needs support (<60),Regular attendance (75-89%),Math,Science,16.0,69
+Student031,69.0,78.0,56.0,77.0,67.7,Developing (60-69),Regular attendance (75-89%),Science,English,22.0,47
+Student032,53.0,56.0,73.0,78.0,60.7,Developing (60-69),Regular attendance (75-89%),English,Math,20.0,67
+Student033,64.0,69.0,53.0,84.0,62.0,Developing (60-69),Regular attendance (75-89%),Science,English,16.0,60
+Student034,94.0,85.0,87.0,95.0,88.7,Advanced (80-100),High attendance (90-100%),Math,Science,9.0,4
+Student035,42.0,55.0,49.0,79.0,48.7,Needs support (<60),Regular attendance (75-89%),Science,Math,13.0,93
+Student036,51.0,51.0,44.0,82.0,48.7,Needs support (<60),Regular attendance (75-89%),Math,English,7.0,93
+Student037,56.0,57.0,41.0,75.0,51.3,Needs support (<60),Regular attendance (75-89%),Science,English,16.0,88
+Student038,96.0,94.0,75.0,99.0,88.3,Advanced (80-100),High attendance (90-100%),Math,English,21.0,5
+Student039,63.0,55.0,40.0,74.0,52.7,Needs support (<60),Low attendance (<75%),Math,English,23.0,87
+Student040,93.0,90.0,100.0,90.0,94.3,Advanced (80-100),High attendance (90-100%),English,Science,10.0,1
+Student041,50.0,61.0,67.0,79.0,59.3,Needs support (<60),Regular attendance (75-89%),English,Math,17.0,72
+Student042,75.0,62.0,65.0,91.0,67.3,Developing (60-69),High attendance (90-100%),Math,Science,13.0,48
+Student043,76.0,84.0,84.0,89.0,81.3,Advanced (80-100),Regular attendance (75-89%),Science,Math,8.0,18
+Student044,81.0,74.0,85.0,92.0,80.0,Advanced (80-100),High attendance (90-100%),English,Science,11.0,23
+Student045,69.0,81.0,94.0,93.0,81.3,Advanced (80-100),High attendance (90-100%),English,Math,25.0,18
+Student046,62.0,60.0,47.0,84.0,56.3,Needs support (<60),Regular attendance (75-89%),Math,English,15.0,79
+Student047,72.0,64.0,75.0,80.0,70.3,Proficient (70-79),Regular attendance (75-89%),English,Science,11.0,42
+Student048,83.0,81.0,100.0,83.0,88.0,Advanced (80-100),Regular attendance (75-89%),English,Science,19.0,6
+Student049,91.0,89.0,87.0,100.0,89.0,Advanced (80-100),High attendance (90-100%),Math,English,4.0,3
+Student050,54.0,46.0,62.0,83.0,54.0,Needs support (<60),Regular attendance (75-89%),English,Science,16.0,85
+Student051,77.0,94.0,76.0,95.0,82.3,Advanced (80-100),High attendance (90-100%),Science,English,18.0,15
+Student052,64.0,63.0,45.0,72.0,57.3,Needs support (<60),Low attendance (<75%),Math,English,19.0,76
+Student053,78.0,78.0,96.0,88.0,84.0,Advanced (80-100),Regular attendance (75-89%),English,Math,18.0,12
+Student054,67.0,63.0,47.0,79.0,59.0,Needs support (<60),Regular attendance (75-89%),Math,English,20.0,73
+Student055,64.0,65.0,72.0,88.0,67.0,Developing (60-69),Regular attendance (75-89%),English,Math,8.0,49
+Student056,62.0,48.0,73.0,80.0,61.0,Developing (60-69),Regular attendance (75-89%),English,Science,25.0,66
+Student057,76.0,86.0,75.0,93.0,79.0,Proficient (70-79),High attendance (90-100%),Science,English,11.0,28
+Student058,80.0,60.0,55.0,94.0,65.0,Developing (60-69),High attendance (90-100%),Math,English,25.0,53
+Student059,66.0,52.0,72.0,75.0,63.3,Developing (60-69),Regular attendance (75-89%),English,Science,20.0,55
+Student060,69.0,78.0,60.0,91.0,69.0,Developing (60-69),High attendance (90-100%),Science,English,18.0,46
+Student061,80.0,57.0,63.0,85.0,66.7,Developing (60-69),Regular attendance (75-89%),Math,Science,23.0,50
+Student062,51.0,64.0,49.0,76.0,54.7,Needs support (<60),Regular attendance (75-89%),Science,English,15.0,81
+Student063,81.0,84.0,81.0,85.0,82.0,Advanced (80-100),Regular attendance (75-89%),Science,Math,3.0,16
+Student064,71.0,79.0,60.0,94.0,70.0,Proficient (70-79),High attendance (90-100%),Science,English,19.0,43
+Student065,60.0,60.0,50.0,73.0,56.7,Needs support (<60),Low attendance (<75%),Math,English,10.0,78
+Student066,74.0,83.0,80.0,80.0,79.0,Proficient (70-79),Regular attendance (75-89%),Science,Math,9.0,28
+Student067,35.0,37.0,41.0,67.0,37.7,Needs support (<60),Low attendance (<75%),English,Math,6.0,100
+Student068,73.0,77.0,91.0,87.0,80.3,Advanced (80-100),Regular attendance (75-89%),English,Math,18.0,22
+Student069,49.0,45.0,69.0,75.0,54.3,Needs support (<60),Regular attendance (75-89%),English,Science,24.0,83
+Student070,89.0,78.0,77.0,92.0,81.3,Advanced (80-100),High attendance (90-100%),Math,English,12.0,18
+Student071,45.0,45.0,36.0,73.0,42.0,Needs support (<60),Low attendance (<75%),Math,English,9.0,98
+Student072,92.0,78.0,84.0,100.0,84.7,Advanced (80-100),High attendance (90-100%),Math,Science,14.0,11
+Student073,69.0,87.0,92.0,83.0,82.7,Advanced (80-100),Regular attendance (75-89%),English,Math,23.0,14
+Student074,81.0,78.0,80.0,89.0,79.7,Proficient (70-79),Regular attendance (75-89%),Math,Science,3.0,24
+Student075,51.0,48.0,70.0,85.0,56.3,Needs support (<60),Regular attendance (75-89%),English,Science,22.0,79
+Student076,47.0,52.0,64.0,74.0,54.3,Needs support (<60),Low attendance (<75%),English,Math,17.0,83
+Student077,63.0,74.0,61.0,81.0,66.0,Developing (60-69),Regular attendance (75-89%),Science,English,13.0,52
+Student078,83.0,88.0,92.0,78.0,87.7,Advanced (80-100),Regular attendance (75-89%),English,Math,9.0,7
+Student079,50.0,46.0,68.0,85.0,54.7,Needs support (<60),Regular attendance (75-89%),English,Science,22.0,81
+Student080,83.0,77.0,92.0,94.0,84.0,Advanced (80-100),High attendance (90-100%),English,Science,15.0,12
+Student081,49.0,63.0,67.0,76.0,59.7,Needs support (<60),Regular attendance (75-89%),English,Math,18.0,69
+Student082,74.0,80.0,77.0,84.0,77.0,Proficient (70-79),Regular attendance (75-89%),Science,Math,6.0,31
+Student083,61.0,66.0,90.0,85.0,72.3,Proficient (70-79),Regular attendance (75-89%),English,Math,29.0,38
+Student084,81.0,81.0,83.0,87.0,81.7,Advanced (80-100),Regular attendance (75-89%),English,Math,2.0,17
+Student085,53.0,49.0,49.0,71.0,50.3,Needs support (<60),Low attendance (<75%),Math,Science,4.0,91
+Student086,41.0,44.0,37.0,83.0,40.7,Needs support (<60),Regular attendance (75-89%),Science,English,7.0,99
+Student087,74.0,90.0,75.0,86.0,79.7,Proficient (70-79),Regular attendance (75-89%),Science,Math,16.0,24
+Student088,45.0,55.0,60.0,77.0,53.3,Needs support (<60),Regular attendance (75-89%),English,Math,15.0,86
+Student089,61.0,71.0,76.0,83.0,69.3,Developing (60-69),Regular attendance (75-89%),English,Math,15.0,45
+Student090,45.0,46.0,55.0,73.0,48.7,Needs support (<60),Low attendance (<75%),English,Math,10.0,93
+Student091,54.0,47.0,40.0,80.0,47.0,Needs support (<60),Regular attendance (75-89%),Math,English,14.0,97
+Student092,77.0,65.0,73.0,83.0,71.7,Proficient (70-79),Regular attendance (75-89%),Math,Science,12.0,39
+Student093,84.0,67.0,73.0,85.0,74.7,Proficient (70-79),Regular attendance (75-89%),Math,Science,17.0,34
+Student094,51.0,69.0,67.0,75.0,62.3,Developing (60-69),Regular attendance (75-89%),Science,Math,18.0,59
+Student095,62.0,60.0,67.0,75.0,63.0,Developing (60-69),Regular attendance (75-89%),English,Science,7.0,57
+Student096,67.0,87.0,67.0,81.0,73.7,Proficient (70-79),Regular attendance (75-89%),Science,Math,20.0,36
+Student097,79.0,97.0,100.0,96.0,92.0,Advanced (80-100),High attendance (90-100%),English,Math,21.0,2
+Student098,46.0,67.0,69.0,89.0,60.7,Developing (60-69),Regular attendance (75-89%),English,Math,23.0,67
+Student099,66.0,68.0,50.0,88.0,61.3,Developing (60-69),Regular attendance (75-89%),Science,English,18.0,64
+Student100,85.0,60.0,64.0,77.0,69.7,Developing (60-69),Regular attendance (75-89%),Math,Science,25.0,44

@@ -1,36 +1,23 @@
-# Student Performance Analyzer
+﻿# Student Progress Tracker
 
-## Problem
-Identify student performance levels and detect at-risk students.
+## Project folders
 
-## Dataset
-Simulated dataset of 60 students with:
-- Subject scores (Math, Science, English)
-- Attendance
+- `frontend/` — HTML, CSS, and JavaScript interface for a student's personal progress
+- `backend/` — local Python HTTP server
+- `api/` — JSON API and request validation
+- `database/` — SQLite storage for the web app
+- `data/` — CSV inputs and reports, plus the SVG chart from the optional analysis script
 
-## Features Created
-- Average score
-- Consistency (std deviation)
-- Strongest subject
-- Weakest subject
+## Run the webpage
 
-## Classification
-Students categorized into:
-- Top Consistent
-- High Performer
-- Average
-- At Risk
+From the project root, start the server:
 
-## Insights
-- Distribution of student categories
-- Identification of weak students
-- Performance patterns
+```bash
+python backend/server.py
+```
 
-## Output
-- CSV file with processed data
-- Visualization of student categories
+Open http://127.0.0.1:8000. A student can configure subjects and grade boundaries, save dated marks, and review weighted averages and personal progress. The app stores profiles and assessments in `database/student_tracker.sqlite3`.
 
-## Tools Used
-- Python
-- Pandas
-- Matplotlib
+## Optional CSV analysis
+
+Run `python student_analysis.py` to create or update files in `data/`. The script reads `data/students.csv` and produces per-student results, class statistics, observed score/attendance combinations, and `data/class_summary.svg`. If the input file is missing, it creates a small example dataset there.

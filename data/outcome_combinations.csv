@@ -1,0 +1,10 @@
+Score Band,Attendance Band,Students,Mean Score
+Advanced (80-100),High attendance (90-100%),14,86.1
+Advanced (80-100),Regular attendance (75-89%),9,83.2
+Developing (60-69),High attendance (90-100%),4,66.4
+Developing (60-69),Low attendance (<75%),3,62.4
+Developing (60-69),Regular attendance (75-89%),18,64.1
+Needs support (<60),Low attendance (<75%),9,49.7
+Needs support (<60),Regular attendance (75-89%),23,54.1
+Proficient (70-79),High attendance (90-100%),5,75.5
+Proficient (70-79),Regular attendance (75-89%),15,75.2
